@@ -1,0 +1,39 @@
+{
+  "templates": {
+    "Option": "0x19D49A0D94Fa5c5Ab5913633e65bc8D5C5611F37",
+    "Receipt": "0x54289884D21f2e5b310A90494ac9CFEC9590464c"
+  },
+  "chains": {
+    "1": {
+      "name": "mainnet",
+      "deploymentBlock": 26602137,
+      "factoryTransaction": "0x256539061274415b5251f07b66d8ac055993b3c52f40d2709980454ef9c63c0a"
+    },
+    "56": {
+      "name": "bsc",
+      "deploymentBlock": 138605453,
+      "factoryTransaction": "0x1ef47d0d28bb1df3bb9757fbef9f5fee92396e5f596bab727c69010295730aae"
+    },
+    "4663": {
+      "name": "robinhood",
+      "deploymentBlock": 135031789,
+      "factoryTransaction": "0xdd63942f8a1a23f98835ba62a7a1189e64e24a6e45f0558f800b1dbc04b7d8fd"
+    },
+    "8453": {
+      "name": "base",
+      "deploymentBlock": 68649086,
+      "factoryTransaction": "0xd7ecb325c43c181286b6ab32b30d036345266152a41c72bd405c5a2b0842a69f"
+    },
+    "43111": {
+      "name": "hemi",
+      "deploymentBlock": 5921153,
+      "factoryTransaction": "0xf856eccb75a63f1336beef015893ce9ba0d229e7e6d02a29e74d8ef7c6abf321"
+    },
+    "57073": {
+      "name": "ink",
+      "deploymentBlock": 63441082,
+      "deployerTransaction": "0xeeb23eb7c03e4033acf07f3897c8d977886f3dce22a72addb2e493d4b2ad656e",
+      "factoryTransaction": "0x86046e71db94eba4be795bdc16351a0ba9f596c0d103d032c84e135ca7c84fb3"
+    }
+  }
+}

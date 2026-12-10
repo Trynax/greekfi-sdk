@@ -3,10 +3,11 @@ import { base } from "./base";
 import { bsc } from "./bsc";
 import { ethereum } from "./ethereum";
 import { hemi } from "./hemi";
+import { ink } from "./ink";
 import { robinhood } from "./robinhood";
 
-/** Chains with a live v1.3 deployment. Base first: it is the default chain. */
-export const CHAINS: Chain[] = [base, ethereum, bsc, robinhood, hemi];
+/** Chains with a live v1.4 deployment. Base first: it is the default chain. */
+export const CHAINS: Chain[] = [base, ethereum, bsc, robinhood, hemi, ink];
 
 export function getChain(chainId: number): Chain {
   const chain = CHAINS.find(c => c.id === chainId);
@@ -23,4 +24,4 @@ export function tokenByAddress(chainId: number, address: string): Token | undefi
   return getChain(chainId).tokens.find(t => t.address.toLowerCase() === a);
 }
 
-export { base, bsc, ethereum, hemi, robinhood };
+export { base, bsc, ethereum, hemi, ink, robinhood };

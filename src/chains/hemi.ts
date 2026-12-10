@@ -1,5 +1,5 @@
 import type { Chain } from "../types";
-import { DEPLOYMENT_BLOCKS, RELEASE } from "../generated/deployments";
+import { DEPLOYMENT_BLOCKS, RELEASE, retiredDeployments } from "../generated/deployments";
 
 export const hemi: Chain = {
   id: 43111,
@@ -12,6 +12,7 @@ export const hemi: Chain = {
     fallback: ["https://hemi.drpc.org","https://rpc.hemi.network/rpc"],
   },
   deployment: { ...RELEASE, deploymentBlock: DEPLOYMENT_BLOCKS[43111] },
+  retiredDeployments: retiredDeployments(43111),
   quote: "USDC.e",
   tokens: [
     { symbol: "WETH", name: "Wrapped Ether", decimals: 18, kind: "underlying", address: "0x4200000000000000000000000000000000000006" },

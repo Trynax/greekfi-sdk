@@ -19,7 +19,7 @@ assert.equal(
   predict(
     "0x18706695e2966efa6c565436e2d5a788ca3321d0123456780100000002000000",
   ).toLowerCase(),
-  "0x9f71b797cb1c45d5f2ca465625d6830467521777",
+  "0x4b5ba0cad097d3b915a3f1f7612e82bf81172d1e",
 );
 
 const [salt, candidate] = process.argv.slice(2);

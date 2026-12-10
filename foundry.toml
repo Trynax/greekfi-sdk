@@ -1,4 +1,4 @@
-# Deployment configuration for the frozen contracts v2.0 source.
+# Deployment configuration for the frozen contracts release source (deployments/mining-inputs.json).
 # Compiler settings match foundry/foundry.toml; the deploy script checks the init-code hash.
 [profile.default]
 src = "foundry/contracts"

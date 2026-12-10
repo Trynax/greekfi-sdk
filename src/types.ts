@@ -27,6 +27,11 @@ export interface Deployment {
   deploymentBlock: number;
 }
 
+export interface RetiredRelease extends Omit<Deployment, "deploymentBlock"> {
+  /** First block with the Factory, by chain id. */
+  deploymentBlocks: Record<number, number>;
+}
+
 export interface Chain {
   id: number;
   /** Filename-safe identifier. */
@@ -43,6 +48,8 @@ export interface Chain {
     fallback: string[];
   };
   deployment: Deployment;
+  /** ABI-compatible retired deployments still indexed alongside the active deployment. */
+  retiredDeployments: Deployment[];
   /** Symbol of the stablecoin markets on this chain are quoted and paid in. */
   quote: string;
   tokens: Token[];

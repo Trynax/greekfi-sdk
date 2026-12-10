@@ -1,5 +1,5 @@
 import type { Chain } from "../types";
-import { DEPLOYMENT_BLOCKS, RELEASE } from "../generated/deployments";
+import { DEPLOYMENT_BLOCKS, RELEASE, retiredDeployments } from "../generated/deployments";
 
 export const bsc: Chain = {
   id: 56,
@@ -12,6 +12,7 @@ export const bsc: Chain = {
     fallback: ["https://bsc-dataseed.bnbchain.org"],
   },
   deployment: { ...RELEASE, deploymentBlock: DEPLOYMENT_BLOCKS[56] },
+  retiredDeployments: retiredDeployments(56),
   quote: "USDT",
   // Binance-Peg tokens use 18 decimals, including USDC and USDT. FDUSD is excluded: its issuer can
   // freeze and pause transfers, which could strand collateral mid-exercise.

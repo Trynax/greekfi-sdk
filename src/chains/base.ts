@@ -1,5 +1,5 @@
 import type { Chain } from "../types";
-import { DEPLOYMENT_BLOCKS, RELEASE } from "../generated/deployments";
+import { DEPLOYMENT_BLOCKS, RELEASE, retiredDeployments } from "../generated/deployments";
 import { CB_STOCKS } from "../data/cbStocks";
 
 export const base: Chain = {
@@ -13,6 +13,7 @@ export const base: Chain = {
     fallback: ["https://mainnet.base.org","https://base-rpc.publicnode.com"],
   },
   deployment: { ...RELEASE, deploymentBlock: DEPLOYMENT_BLOCKS[8453] },
+  retiredDeployments: retiredDeployments(8453),
   quote: "USDC",
   tokens: [
     { symbol: "WETH", name: "Wrapped Ether", decimals: 18, kind: "underlying", address: "0x4200000000000000000000000000000000000006" },

@@ -15,17 +15,16 @@ yarn build          # tsup -> dist/ (prepack runs it, so git installs build on t
 
 ## Layout
 
-- `src/chains/<chain>.ts`: hand-curated, one file per v1.3 chain (ethereum, bsc, base, robinhood, hemi): explorer,
+- `src/chains/<chain>.ts`: hand-curated, one file per v1.4 chain (ethereum, bsc, base, robinhood, hemi, ink): explorer,
   RPCs (Alchemy network slug first, public fallbacks) and every listed token.
 - `src/generated/`: never hand-edit. `abi.ts` comes from `scripts/generateAbi.mjs`, `deployments.ts` from
   `scripts/registerDeployment.mjs`.
 - `src/data/cbStocks.json`: Coinbase tokenized-stock catalog for Base (`yarn sync:stocks` refreshes it).
-- `deployments/`: the state of record. `deterministic-release.json` (Factory, salt, init-code hash), `v1.3.json`
-  (templates, deploy blocks), `<chainId>.json`, `mining-inputs.json`. `v2.0.json`, `mining-v2.0.tar.gz` and
-  `archive/` are legacy releases.
-- `foundry/`: submodule greekfi/contracts pinned to `sourceCommit` in `deployments/mining-inputs.json` (`c7200d4`).
-  `git describe` calls it `v2.0-2`, but it is bytecode-identical to tag `1.3` (`1ec4066` changed only NatSpec).
-  Advance it only for a new release.
+- `deployments/`: the state of record. `deterministic-release.json` (Factory, salt, init-code hash), `v1.4.json`
+  (templates, deploy blocks), `<chainId>.json`, `mining-inputs.json`, `mining-v1.4.tar.gz`. `v1.3.json`, `v2.0.json`,
+  their mining archives and `archive/` are earlier releases (v1.3 copies in `archive/v1.3/`).
+- `foundry/`: submodule greekfi/contracts pinned to `sourceCommit` in `deployments/mining-inputs.json` (`fccc8ca`,
+  the v1.4 source). Advance it only for a new release.
 - `scripts/verify-vanity.mjs` (`yarn verify:vanity`), `scripts/create2crunch-owner-bound.patch`: vanity-salt tools.
 
 Only the Alchemy key is secret; apps read it from `ALCHEMY_API_KEY`.

@@ -1,0 +1,8 @@
+{
+  "networkName": "ink",
+  "0x999999999999c45B20e740009ae8Aa33ddc50d55": "Factory",
+  "0x19D49A0D94Fa5c5Ab5913633e65bc8D5C5611F37": "Option",
+  "0x54289884D21f2e5b310A90494ac9CFEC9590464c": "Receipt",
+  "0x7Fdda380f809bF5F9dF6eF3C23cd9Efd8FD16f1a": "OptionUtils",
+  "0x4Ca1f4A8371301FA3FD0F95831E8F7B0b32c6a60": "FactoryDeployer"
+}

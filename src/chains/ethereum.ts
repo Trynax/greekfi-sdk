@@ -1,5 +1,5 @@
 import type { Chain } from "../types";
-import { DEPLOYMENT_BLOCKS, RELEASE } from "../generated/deployments";
+import { DEPLOYMENT_BLOCKS, RELEASE, retiredDeployments } from "../generated/deployments";
 
 export const ethereum: Chain = {
   id: 1,
@@ -12,6 +12,7 @@ export const ethereum: Chain = {
     fallback: ["https://ethereum-rpc.publicnode.com"],
   },
   deployment: { ...RELEASE, deploymentBlock: DEPLOYMENT_BLOCKS[1] },
+  retiredDeployments: retiredDeployments(1),
   quote: "USDC",
   tokens: [
     { symbol: "WETH", name: "Wrapped Ether", decimals: 18, kind: "underlying", address: "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2" },

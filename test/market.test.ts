@@ -8,7 +8,7 @@ test("setup message text is stable (the maker verifies signatures against it)", 
     [
       "Greek trade setup",
       "Chain: 8453",
-      "Factory: 0x9999999999906a9a5b3cfb1151ac6812b3042191",
+      "Factory: 0x999999999999c45b20e740009ae8aa33ddc50d55",
       "Terms: 0xabc",
       "Wallet: 0xabcd",
       "Amount: 1000000",
